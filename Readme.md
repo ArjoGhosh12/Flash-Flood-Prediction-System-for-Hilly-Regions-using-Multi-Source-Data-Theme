@@ -254,16 +254,6 @@ With **one** positive test event, these numbers are anecdotal. Accuracy is misle
 
 Expand verified flood records; event-based validation and probability calibration; lower-latency observations and ground sensors; village-level meteorology; forecast-driven inference; slope-stability and landslide modelling; exposure and vulnerability layers.
 
-## Housekeeping before sharing or publishing
-
-- Remove `frontend/node_modules/`, `__pycache__/` and `.env` from the repository and add them to `.gitignore`.
-- Large rasters and shapefiles in `data/` are better kept out of Git (use Git LFS or external storage).
-- Complete `requirements.txt` as noted above.
-
-## Verification note
-
-This README was checked against the project source: susceptibility and baseline weights, the 7-day label buffer, the API decay of 0.85, the composite formula, hazard thresholds, API routes, the scheduler order and the model comparison CSV. The full pipeline was not re-run, and DEM and boundary provenance remain unconfirmed.
-
 ## Disclaimer
 
 This is an academic research prototype provided without warranty. It must not be used for emergency decision-making.
