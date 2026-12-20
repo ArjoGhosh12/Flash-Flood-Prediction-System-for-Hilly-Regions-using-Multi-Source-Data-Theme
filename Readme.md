@@ -45,7 +45,7 @@ flowchart TD
 | India Flood Inventory v3 (`data/raw/flood_history/source/`) | Dated disaster records | Candidate flood events and labels |
 | Open-Meteo | Weather forecasts | Forecast display (not used for inference) |
 
-> Exact DEM product and boundary publisher are not recorded in the code. Confirm and cite them before publication.
+
 
 ## How the calculations work
 
