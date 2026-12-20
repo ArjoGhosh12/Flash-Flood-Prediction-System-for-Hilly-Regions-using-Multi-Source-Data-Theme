@@ -1,0 +1,19 @@
+{
+    "model": "XGBoost",
+    "accuracy": 0.969079939668175,
+    "balanced_accuracy": 0.4849056603773585,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1_score": 0.0,
+    "roc_auc": 0.09698113207547171,
+    "average_precision": 0.0007656967840735069,
+    "specificity": 0.969811320754717,
+    "false_positive_rate": 0.03018867924528302,
+    "true_positive": 0,
+    "true_negative": 1285,
+    "false_positive": 40,
+    "false_negative": 1,
+    "threshold": 0.5,
+    "test_positive_count": 1,
+    "label_mode": "experimental_assumed_non_events"
+}

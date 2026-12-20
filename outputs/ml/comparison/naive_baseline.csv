@@ -1,0 +1,2 @@
+model,accuracy,balanced_accuracy,recall,precision,f1_score,roc_auc,average_precision
+Always Negative,0.9992458521870287,0.5,0.0,0.0,0.0,0.5,0.0007541478129713424

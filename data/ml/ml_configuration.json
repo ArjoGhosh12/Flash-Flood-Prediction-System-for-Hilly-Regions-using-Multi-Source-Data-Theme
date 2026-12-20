@@ -1,0 +1,25 @@
+{
+    "target": "provisional_label",
+    "label_mode": "experimental_assumed_non_events",
+    "features": [
+        "forecast_rainfall_daily_mm",
+        "forecast_rainfall_spatial_max_mm",
+        "forecast_rainfall_sum_3d",
+        "forecast_rainfall_sum_7d",
+        "forecast_soil_moisture_daily",
+        "forecast_soil_moisture_mean_7d",
+        "forecast_antecedent_precipitation_index",
+        "forecast_rainfall_3d_soil_interaction"
+    ],
+    "number_of_features": 8,
+    "train_end_date": "2019-12-31",
+    "test_start_date": "2020-01-31",
+    "minimum_completeness": 0.6,
+    "random_state": 42,
+    "scale_pos_weight": 385.75,
+    "train_positive_count": 4,
+    "train_negative_count": 1543,
+    "test_positive_count": 1,
+    "test_negative_count": 1325,
+    "preprocessing": "fit_inside_training_pipeline"
+}

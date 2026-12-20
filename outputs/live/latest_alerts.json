@@ -1,0 +1,29 @@
+{
+    "district": "Chamoli",
+    "generated_at_utc": "2026-12-20T21:52:53.804997+00:00",
+    "operational_warning": false,
+    "notification_count": 3,
+    "notifications": [
+        {
+            "type": "STALE_DATA",
+            "severity": "warning",
+            "model": "Logistic Regression",
+            "title": "Delayed environmental observations",
+            "message": "Logistic Regression: observations are 27 days old. Current notifications suppressed."
+        },
+        {
+            "type": "STALE_DATA",
+            "severity": "warning",
+            "model": "Random Forest",
+            "title": "Delayed environmental observations",
+            "message": "Random Forest: observations are 27 days old. Current notifications suppressed."
+        },
+        {
+            "type": "STALE_DATA",
+            "severity": "warning",
+            "model": "XGBoost",
+            "title": "Delayed environmental observations",
+            "message": "XGBoost: observations are 27 days old. Current notifications suppressed."
+        }
+    ]
+}

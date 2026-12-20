@@ -1,0 +1,7 @@
+feature,weight,inverse
+twi_mean,0.25,False
+distance_to_stream_mean,0.25,True
+flow_accumulation_log_mean,0.2,False
+area_within_250m_stream_pct,0.15,False
+elevation_mean,0.1,True
+slope_mean,0.05,True

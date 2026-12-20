@@ -1,0 +1,6 @@
+feature,weight,reference
+forecast_rainfall_daily_mm,0.3,100.0
+forecast_rainfall_sum_3d,0.25,200.0
+forecast_rainfall_sum_7d,0.15,350.0
+forecast_soil_moisture_daily,0.2,0.5
+forecast_antecedent_precipitation_index,0.1,150.0

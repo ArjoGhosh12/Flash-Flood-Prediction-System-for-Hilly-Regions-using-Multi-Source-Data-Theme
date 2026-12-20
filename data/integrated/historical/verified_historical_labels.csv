@@ -1,0 +1,6 @@
+date,district,flood_label,provisional_label,label_status,episode_id,excluded_period
+2016-07-01,Chamoli,1,1,confirmed_flash_flood,CHM-EP-20160701,True
+2019-06-02,Chamoli,1,1,confirmed_flash_flood,CHM-EP-20190602,True
+2019-08-06,Chamoli,1,1,confirmed_flash_flood,CHM-EP-20190806,True
+2019-08-08,Chamoli,1,1,confirmed_flash_flood,CHM-EP-20190808,True
+2023-08-13,Chamoli,1,1,confirmed_flash_flood,CHM-EP-20230813,True

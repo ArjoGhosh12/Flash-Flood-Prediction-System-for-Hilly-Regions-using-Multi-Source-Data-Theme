@@ -1,0 +1,9 @@
+feature,importance
+forecast_rainfall_daily_mm,0.29722462907139247
+forecast_rainfall_spatial_max_mm,0.2562648721490531
+forecast_rainfall_sum_3d,0.1269715420417727
+forecast_rainfall_3d_soil_interaction,0.09682031051700427
+forecast_soil_moisture_mean_7d,0.08810807040107117
+forecast_rainfall_sum_7d,0.062351854112978916
+forecast_antecedent_precipitation_index,0.05886317712801367
+forecast_soil_moisture_daily,0.013395544578713758

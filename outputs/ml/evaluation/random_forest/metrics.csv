@@ -1,0 +1,2 @@
+model,accuracy,balanced_accuracy,precision,recall,f1_score,roc_auc,average_precision,specificity,false_positive_rate,true_positive,true_negative,false_positive,false_negative,threshold,test_positive_count,label_mode
+Random Forest,0.8921568627450981,0.4464150943396226,0.0,0.0,0.0,0.730566037735849,0.002785515320334262,0.8928301886792452,0.10716981132075472,0,1183,142,1,0.5,1,experimental_assumed_non_events

@@ -1,0 +1,2 @@
+model,accuracy,balanced_accuracy,precision,recall,f1_score,roc_auc,average_precision,specificity,false_positive_rate,true_positive,true_negative,false_positive,false_negative,threshold,test_positive_count,label_mode
+Logistic Regression,0.8069381598793364,0.9033962264150943,0.0038910505836575876,1.0,0.007751937984496124,0.8339622641509434,0.004524886877828055,0.8067924528301886,0.1932075471698113,1,1069,256,0,0.5,1,experimental_assumed_non_events

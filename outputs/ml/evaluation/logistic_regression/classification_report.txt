@@ -1,0 +1,8 @@
+                   precision    recall  f1-score   support
+
+Assumed non-flood       1.00      0.81      0.89      1325
+            Flood       0.00      1.00      0.01         1
+
+         accuracy                           0.81      1326
+        macro avg       0.50      0.90      0.45      1326
+     weighted avg       1.00      0.81      0.89      1326

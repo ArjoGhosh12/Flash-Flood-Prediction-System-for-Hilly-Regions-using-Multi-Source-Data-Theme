@@ -1,0 +1,50 @@
+[
+    {
+        "district": "Chamoli",
+        "date": "2026-11-24",
+        "observation_cutoff_date": "2026-11-23",
+        "generated_at_utc": "2026-12-20T21:52:44.798325+00:00",
+        "model_id": "logistic_regression",
+        "model_name": "Logistic Regression",
+        "hazard_score": 0.24923457563654167,
+        "hazard_level": "Low",
+        "predicted_label": 0,
+        "decision_threshold": 0.5,
+        "observation_age_days": 27,
+        "data_freshness": "Stale",
+        "assessment_type": "experimental_recent_data_assessment",
+        "operational_warning": false
+    },
+    {
+        "district": "Chamoli",
+        "date": "2026-11-24",
+        "observation_cutoff_date": "2026-11-23",
+        "generated_at_utc": "2026-12-20T21:52:45.187504+00:00",
+        "model_id": "random_forest",
+        "model_name": "Random Forest",
+        "hazard_score": 0.0,
+        "hazard_level": "Very Low",
+        "predicted_label": 0,
+        "decision_threshold": 0.5,
+        "observation_age_days": 27,
+        "data_freshness": "Stale",
+        "assessment_type": "experimental_recent_data_assessment",
+        "operational_warning": false
+    },
+    {
+        "district": "Chamoli",
+        "date": "2026-11-24",
+        "observation_cutoff_date": "2026-11-23",
+        "generated_at_utc": "2026-12-20T21:52:45.276132+00:00",
+        "model_id": "xgboost",
+        "model_name": "XGBoost",
+        "hazard_score": 0.06972809880971909,
+        "hazard_level": "Very Low",
+        "predicted_label": 0,
+        "decision_threshold": 0.5,
+        "observation_age_days": 27,
+        "data_freshness": "Stale",
+        "assessment_type": "experimental_recent_data_assessment",
+        "operational_warning": false
+    }
+]

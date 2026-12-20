@@ -1,0 +1,119 @@
+# ==========================================================
+# Secrets and credentials  
+# ==========================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+service-account*.json
+.config/earthengine/
+
+# ==========================================================
+# Python
+# ==========================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing / tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+# .ipynb_checkpoints/
+
+# ==========================================================
+# Node / React (frontend)
+# ==========================================================
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.eslintcache
+
+# ==========================================================
+# Large geospatial data  (use Git LFS or external storage)
+# ==========================================================
+# Rasters (DEM, slope, flow accumulation, TWI, rainfall tiles, ...)
+*.tif
+*.tiff
+
+# Vector data
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.sbn
+*.sbx
+*.cpg
+*.prj
+*.shp.xml
+*.kml
+*.kmz
+
+# # Large GeoJSON (village boundaries); remove this line if you want
+# # the small district boundary tracked
+# data/processed/boundaries/chamoli_villages.geojson
+# data/raw/boundaries/*.geojson
+
+# # Large derived CSVs (regenerate with the scripts in src/)
+# data/integrated/spatial/chamoli_spatiotemporal_features.csv
+# data/integrated/historical/features/chamoli_historical_advanced_features.csv
+# data/raw/flood_history/source/India_Flood_Inventory_v3.csv
+
+# ==========================================================
+# Generated outputs and live-pipeline artefacts
+# ==========================================================
+# outputs/live/
+# outputs/maps/
+# outputs/ml_spatial_hazard/
+*.log
+*.tmp
+
+# Live data refreshed by the scheduler
+data/raw/live/
+data/processed/live/
+
+# ==========================================================
+# Trained models  (comment out to track small models)
+# ==========================================================
+# models/*.joblib
+# models/*.pkl
+
+# ==========================================================
+# Keep empty placeholder directories
+# ==========================================================
+!.gitkeep
+
+# ==========================================================
+# Editors and OS
+# ==========================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini

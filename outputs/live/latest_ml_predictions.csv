@@ -1,0 +1,4 @@
+district,date,observation_cutoff_date,generated_at_utc,model_id,model_name,hazard_score,hazard_level,predicted_label,decision_threshold,observation_age_days,data_freshness,assessment_type,operational_warning
+Chamoli,2026-11-24,2026-11-23,2026-12-20T21:52:44.798325+00:00,logistic_regression,Logistic Regression,0.24923457563654167,Low,0,0.5,27,Stale,experimental_recent_data_assessment,False
+Chamoli,2026-11-24,2026-11-23,2026-12-20T21:52:45.187504+00:00,random_forest,Random Forest,0.0,Very Low,0,0.5,27,Stale,experimental_recent_data_assessment,False
+Chamoli,2026-11-24,2026-11-23,2026-12-20T21:52:45.276132+00:00,xgboost,XGBoost,0.06972809880971909,Very Low,0,0.5,27,Stale,experimental_recent_data_assessment,False

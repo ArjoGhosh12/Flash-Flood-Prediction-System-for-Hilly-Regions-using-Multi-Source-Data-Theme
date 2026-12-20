@@ -1,0 +1,1 @@
+event_id,event_start_date,event_end_date,primary_hazard,event_description,affected_village,village_lgd_code,river_name,latitude,longitude,location_precision,severity,source_name,source_url,source_publication_date,evidence_summary,confidence,verification_status,year,month,day,day_of_year,duration_days,season,label_status,flood_label,spatially_located,village_identified

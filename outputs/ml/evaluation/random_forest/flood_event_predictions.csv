@@ -1,0 +1,2 @@
+date,episode_id,label_status,flood_label,provisional_label,observation_cutoff_date,selected_feature_completeness,actual_label,flood_score,predicted_label,correct_prediction
+2023-08-13,CHM-EP-20230813,confirmed_flash_flood,1.0,1,2023-08-12,1.0,1,0.09574967001848562,0,False

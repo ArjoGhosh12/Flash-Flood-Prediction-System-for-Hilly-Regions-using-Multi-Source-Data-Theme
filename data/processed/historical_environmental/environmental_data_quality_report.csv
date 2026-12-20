@@ -1,0 +1,14 @@
+dataset,column,missing_count,missing_percentage
+rainfall,date,0,0.0
+rainfall,rainfall_mean_mm,0,0.0
+rainfall,rainfall_max_mm,0,0.0
+rainfall,valid_pixel_count,0,0.0
+rainfall,image_count,0,0.0
+soil_moisture,date,0,0.0
+soil_moisture,soil_moisture_mean,0,0.0
+soil_moisture,soil_moisture_median,0,0.0
+soil_moisture,soil_moisture_min,0,0.0
+soil_moisture,soil_moisture_max,0,0.0
+soil_moisture,soil_moisture_stdDev,0,0.0
+soil_moisture,soil_moisture_count,0,0.0
+soil_moisture,image_count,0,0.0

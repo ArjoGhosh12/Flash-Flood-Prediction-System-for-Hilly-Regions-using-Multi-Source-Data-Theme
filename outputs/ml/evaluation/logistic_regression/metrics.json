@@ -1,0 +1,19 @@
+{
+    "model": "Logistic Regression",
+    "accuracy": 0.8069381598793364,
+    "balanced_accuracy": 0.9033962264150943,
+    "precision": 0.0038910505836575876,
+    "recall": 1.0,
+    "f1_score": 0.007751937984496124,
+    "roc_auc": 0.8339622641509434,
+    "average_precision": 0.004524886877828055,
+    "specificity": 0.8067924528301886,
+    "false_positive_rate": 0.1932075471698113,
+    "true_positive": 1,
+    "true_negative": 1069,
+    "false_positive": 256,
+    "false_negative": 0,
+    "threshold": 0.5,
+    "test_positive_count": 1,
+    "label_mode": "experimental_assumed_non_events"
+}

@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  color: #e2e8f0;
+  background: #0b1120;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+input,
+select {
+  color-scheme: dark;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 8px;
+}
+
+.panel {
+  background: #111c2e;
+  border: 1px solid #253348;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  background: #172c30;
+  border-radius: 10px;
+  z-index: 0;
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: #111827;
+  color: #e2e8f0;
+}
+
+.leaflet-popup-content {
+  line-height: 1.7;
+}
+
+.leaflet-tooltip {
+  background: #111827;
+  color: #e2e8f0;
+  border: 1px solid #334155;
+}
+.dark-map-tiles {
+  filter: invert(100%)
+          hue-rotate(180deg)
+          brightness(90%)
+          contrast(90%);
+}
