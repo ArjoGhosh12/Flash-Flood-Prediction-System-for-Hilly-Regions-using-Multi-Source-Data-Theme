@@ -8,3 +8,5 @@ rioxarray
 shapely
 pyproj
 matplotlib
+uvicorn
+fastapi
