@@ -1,0 +1,55 @@
+services:
+
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: arjo123/floodwatch-backend:latest
+
+    container_name: floodwatch-backend
+
+    ports:
+      - "8000:8000"
+
+    volumes:
+      - ./data:/app/data
+      - ./outputs:/app/outputs
+
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+
+    image: arjo123/floodwatch-frontend:latest
+
+    container_name: floodwatch-frontend
+
+    ports:
+      - "3000:80"
+
+    depends_on:
+      - backend
+
+    restart: unless-stopped
+
+  scheduler:
+    image: arjo123/floodwatch-backend:latest
+
+    container_name: floodwatch-scheduler
+
+    command: ["python", "src/scheduler.py"]
+
+    volumes:
+      - ./data:/app/data
+      - ./outputs:/app/outputs
+
+    depends_on:
+      - backend
+
+    profiles:
+      - live
+
+    restart: unless-stopped
