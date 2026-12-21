@@ -18,9 +18,14 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 COPY backend/ ./backend/
 COPY src/ ./src/
+COPY models/ ./models/
 
-RUN mkdir -p data outputs
+COPY data/integrated/ ./data/integrated/
+COPY data/processed/ ./data/processed/
+
+COPY outputs/ml/ ./outputs/ml/
+COPY outputs/live/ ./outputs/live/
 
 EXPOSE 8000
 
-CMD ["uvicorn", "backend.main:app", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["sh", "-c", "uvicorn backend.main:app --host 0.0.0.0 --port ${PORT:-8000}"]
