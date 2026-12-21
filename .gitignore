@@ -61,7 +61,7 @@ pnpm-debug.log*
 *.tiff
 
 # Vector data
-*.gpkg
+
 *.shp
 *.shx
 *.dbf
