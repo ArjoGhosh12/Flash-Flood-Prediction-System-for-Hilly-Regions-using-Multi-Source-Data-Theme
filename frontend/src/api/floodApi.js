@@ -1,9 +1,11 @@
 import axios from "axios";
 
+// ==========================================================
+// API CONFIGURATION
+// ==========================================================
+
 const api = axios.create({
-  baseURL:
-    import.meta.env.VITE_API_BASE_URL ||
-    "http://127.0.0.1:8000",
+  baseURL: import.meta.env.VITE_API_BASE_URL || "",
 
   timeout: 60000,
 
@@ -12,10 +14,18 @@ const api = axios.create({
   },
 });
 
+// ==========================================================
+// SYSTEM HEALTH
+// ==========================================================
+
 export const getHealth = async () => {
   const response = await api.get("/api/health");
   return response.data;
 };
+
+// ==========================================================
+// ML MODELS AND HISTORICAL DATES
+// ==========================================================
 
 export const getModels = async () => {
   const response = await api.get("/api/models");
@@ -27,6 +37,10 @@ export const getDates = async () => {
   return response.data;
 };
 
+// ==========================================================
+// FLOOD PREDICTION
+// ==========================================================
+
 export const predictFlood = async (date, model) => {
   const response = await api.post("/api/predict", {
     date,
@@ -36,6 +50,10 @@ export const predictFlood = async (date, model) => {
   return response.data;
 };
 
+// ==========================================================
+// ENVIRONMENTAL DATA
+// ==========================================================
+
 export const getEnvironment = async (date) => {
   const response = await api.get("/api/environment", {
     params: { date },
@@ -43,6 +61,10 @@ export const getEnvironment = async (date) => {
 
   return response.data;
 };
+
+// ==========================================================
+// SPATIAL HAZARD ASSESSMENT
+// ==========================================================
 
 export const getHazardMap = async (date, model) => {
   const response = await api.get("/api/map", {
@@ -72,15 +94,28 @@ export const getVillageHazards = async (
   return response.data;
 };
 
+// ==========================================================
+// HISTORICAL FLOOD EVENTS
+// ==========================================================
+
 export const getFloodEvents = async () => {
   const response = await api.get("/api/flood-events");
   return response.data;
 };
 
+// ==========================================================
+// MODEL PERFORMANCE
+// ==========================================================
+
 export const getModelPerformance = async () => {
   const response = await api.get("/api/model-performance");
   return response.data;
 };
+
+// ==========================================================
+// LIVE MONITORING
+// ==========================================================
+
 export const getLivePredictions = async () => {
   const response = await api.get("/api/live/predictions");
   return response.data;
@@ -113,6 +148,11 @@ export const getPipelineStatus = async () => {
   const response = await api.get("/api/live/pipeline-status");
   return response.data;
 };
+
+// ==========================================================
+// LIVE SPATIAL ASSESSMENT
+// ==========================================================
+
 export const getLiveMap = async (model) => {
   const response = await api.get("/api/live/map", {
     params: { model },
@@ -120,7 +160,6 @@ export const getLiveMap = async (model) => {
 
   return response.data;
 };
-
 
 export const getLiveVillages = async (model) => {
   const response = await api.get("/api/live/villages", {
@@ -130,7 +169,6 @@ export const getLiveVillages = async (model) => {
   return response.data;
 };
 
-
 export const getLiveSummary = async (model) => {
   const response = await api.get("/api/live/summary", {
     params: { model },
@@ -138,4 +176,5 @@ export const getLiveSummary = async (model) => {
 
   return response.data;
 };
+
 export default api;
