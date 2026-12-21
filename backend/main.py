@@ -85,11 +85,13 @@ app.add_middleware(
 
         "http://localhost:8501",
 
-        "http://127.0.0.1:8501"
+        "http://127.0.0.1:8501",
+
+        "https://flash-flood-prediction-system-for-h.vercel.app",
 
     ],
 
-    allow_credentials=False,
+    allow_credentials=True,
 
     allow_methods=["GET", "POST"],
 
