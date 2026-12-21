@@ -1,12 +1,35 @@
+# ---- Earth Engine / data acquisition ----
 earthengine-api
 geemap
-pandas
-numpy
+requests
+python-dotenv
+
+# ---- Geospatial processing ----
 geopandas
 rasterio
 rioxarray
 shapely
 pyproj
+whitebox
+
+# ---- Data science / ML ----
+pandas
+numpy
+scipy
+scikit-learn
+xgboost
+joblib
+
+# ---- Visualisation and maps ----
 matplotlib
-uvicorn
+seaborn
+folium
+branca
+
+# ---- Backend API ----
 fastapi
+uvicorn
+pydantic
+
+# ---- Scheduler (live pipeline) ----
+apscheduler
