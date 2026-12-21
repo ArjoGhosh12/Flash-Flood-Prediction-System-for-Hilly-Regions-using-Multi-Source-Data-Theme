@@ -15,6 +15,7 @@ services:
     volumes:
       - ./data:/app/data
       - ./outputs:/app/outputs
+      - ./models:/app/models:ro
 
     restart: unless-stopped
 
@@ -45,6 +46,7 @@ services:
     volumes:
       - ./data:/app/data
       - ./outputs:/app/outputs
+      - ./models:/app/models:ro
 
     depends_on:
       - backend
